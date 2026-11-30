@@ -42,6 +42,6 @@ The results show the person's dominant model, their least-practiced model with a
 
 ## How it connects
 
-This is where the work starts. A team's spread of mental models shows which habits to build first. The [AI Product Coach](../pm-potential-ai-product-coach/) then practices those habits on real work: say what you believe, let AI push back, then make the call yourself.
+This is where the work starts. A team's spread of mental models shows which habits to build first. The [AI Product Coach](../ai-product-coach/) then practices those habits on real work: say what you believe, let AI push back, then make the call yourself.
 
 `assessment.html` is the full source: a single self-contained page.
