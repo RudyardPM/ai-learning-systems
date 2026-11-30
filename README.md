@@ -14,7 +14,7 @@ This repo holds an assessment, four of those skills and a voice agent. Each fold
 | --- | --- | --- |
 | [Job Aid Reviewer](job-aid-reviewer/) | Scores a job aid against a 7-dimension rubric and drafts fixes for approval | Quality control for a performance-support library, so content holds up when an executive reads it |
 | [Job Aid Improvement Interviewer](job-aid-improvement-interviewer/) | Walks the author through each proposed fix, one decision at a time | Turns a long review into fast, owned decisions instead of a wall of feedback |
-| [AI Product Coach](pm-potential-ai-product-coach/) | Coaches a PM live through using AI as a thinking partner on real work | Builds the habit of pressure-testing your own thinking, not outsourcing it |
+| [AI Product Coach](ai-product-coach/) | Coaches a PM live through using AI as a thinking partner on real work | Builds the habit of pressure-testing your own thinking, not outsourcing it |
 | [PM Interview Mock Tutor](pm-interview-mock-tutor/) | Runs a realistic mock PM interview with short tutor nudges in the moment | Practice with feedback at the moment of the mistake, not in a summary afterward |
 | [Story Tool](story-tool-voice-agent/) | A voice agent that guides someone to notice the story behind a frustrating pattern and retell it | Reaches the first moment of insight, then hands off to a coach |
 
