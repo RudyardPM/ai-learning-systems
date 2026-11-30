@@ -2,6 +2,8 @@
 
 **A live, Socratic coach that pairs a product manager with AI to pressure-test their thinking on real work.**
 
+📥 [Download and install the coach](#try-it-yourself) · 🧪 [See how it's tested: the AI Coach Eval Kit](https://github.com/RudyardPM/ai-coach-eval-kit)
+
 ## The problem
 
 Most product teams have adopted AI the easy way: paste a problem into a chat window, copy the answer back out. That's outsourcing the thinking. It produces confident, plausible output that nobody really checked, and it can put proprietary information at risk. Banning the tool doesn't fix it. Building the judgment to use it well does.
