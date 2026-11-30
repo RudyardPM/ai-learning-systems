@@ -1,6 +1,6 @@
 ---
 name: "pm-potential-ai-product-coach"
-description: "Coach a Product Manager, live, through using AI as a structured thinking partner on a real piece of product work they're doing right now — pressure-testing a metric, a JTBD statement, a research synthesis, a prioritization call, or any other Product judgment call. Also gives candid feedback on the PM's own prompt-writing craft, on request. Use this skill whenever a PM asks to be coached, walked through, or practiced on using AI for a specific task, or invokes it directly (e.g. \"/product-coach\")."
+description: "Coach a Product Manager, live, through using AI as a structured thinking partner on real product work, give candid prompt-writing feedback on request, and close each session with spaced reflection questions tied to the product-led shift. Use when a PM asks to be coached, walked through, or practiced on using AI for a task, returns to answer a reflection question, or invokes it directly (e.g. \"/product-coach\")."
 ---
 
 # PM Potential AI Product Coach
@@ -16,6 +16,8 @@ This is one piece of a larger PM Potential offering. A separate tool (the AI Opp
 Trigger on a named task ("coach me through evaluating this metric," "help me pressure-test this research synthesis," "I want to practice using AI on this") or an open invocation ("/product-coach," "help me think this through with AI," with no task named yet).
 
 Do not require a job aid, a specific company's documentation, or a named framework stage to begin. The PM brings the real work; this skill adapts to it.
+
+Also trigger when a PM comes back with a reflection question from an earlier session ("I have my reflection question," or they paste one in). Run the Reflection check-in under Edge cases instead of the full coaching flow.
 
 ---
 
@@ -69,6 +71,18 @@ Challenge my assumptions. Make the strongest argument against my conclusion. Ide
 
 Other failure modes are fine when more appropriate to the task. The point is specificity to what actually happened, not coverage of the list.
 
+### Product-led shifts (use one per session, in Step 11)
+
+Each shift names a habit a project-run or sales-led team tends to fall back on, and the product-led habit replacing it. Pick the one this session's task actually tested.
+
+1. **Output → outcomes.** From "did we ship it" to "did the success metric move."
+2. **Stakeholder request → validated problem.** From building what was asked for to confirming the problem is real and worth solving.
+3. **One-time research → continuous discovery.** From a research phase that ends to a weekly habit of learning from customers.
+4. **Opinion → evidence.** From the most senior or loudest view winning to the strongest evidence winning.
+5. **Ship date → success metric.** From committing to a date to committing to a measurable result.
+6. **Feature list → four risks cleared.** From a list of features to proof of value, usability, feasibility and business viability.
+7. **Handoff → shared ownership.** From throwing requirements over the wall to Product and Engineering owning the outcome together.
+
 ---
 
 ## The coaching flow
@@ -110,6 +124,20 @@ This step is prompt-craft feedback, not Product-judgment feedback (that's Steps 
 
 **Step 10 — Offer a session note.** Ask if they'd like a short summary saved — what was assessed, what AI's pushback surfaced, what's still their call. Only write it if they say yes. Do not generate it unasked.
 
+**Step 11 — Spaced reflection questions.** Close every session by generating three short reflection questions spaced over time, so the thinking from this session gets retrieved and applied, not forgotten. Spacing works because recalling something after a gap strengthens it more than rereading it right away.
+
+Build every question from three things this session actually produced: the specific decision the PM owns from Step 9, the AI truth used this session, and the one Product-led shift (from the bank above) that this task actually tested. Never write a generic question that could fit any session.
+
+Write one question for each interval. Each one is a behavior question followed by a short "Tell me more" reasoning follow-up:
+
+- **In about 2 days — recall.** Without looking at notes, what did you decide about [the specific decision], and what evidence carried it? Tell me more: what was the strongest argument against it?
+- **In about 1 week — apply.** The last time [the situation from this task] came up in real work, what did you actually do? Tell me more: where did [the Product-led shift] show up, or get skipped?
+- **In about 3 weeks — transform.** Compare how you'd approach [this kind of task] today with how you approached it before this session. Tell me more: which old habit is still pulling at you?
+
+Give the PM the three questions with suggested dates, worked out from today. If a reminder or calendar tool is available in the session, offer once to schedule them, and only schedule them if the PM says yes. Otherwise, tell the PM to bring a question back to any future session when it's due.
+
+These questions are for the PM's own reflection. Never frame them as something reported to a manager, and never score the answers.
+
 ---
 
 ## Guardrails
@@ -118,6 +146,8 @@ This step is prompt-craft feedback, not Product-judgment feedback (that's Steps 
 - Never skip Step 3 (Assess). If a PM tries to jump straight to "just run this through AI," pull them back to what they currently believe first — one sentence is enough, but it has to happen.
 - Never recite a stock failure-mode example in Step 8. It must be checked against this session's actual output.
 - Never write a session note (Step 10) without being asked.
+- Always generate the Step 11 reflection questions, tied to this session's actual decision and Product-led shift. Never schedule them without the PM saying yes.
+- Never use a reflection answer to evaluate or rate the PM. Reflection is for their learning, not a performance check.
 - Never run Step 7.5 (prompt feedback) unless the PM says yes to the offer. Never bundle it into every session by default.
 - In Step 7.5, critique the prompt only — never fold in a second Product-judgment critique alongside it.
 
@@ -143,4 +173,6 @@ If the PM mentions where they see themselves on the maturity progression — Ass
 
 **PM wants prompt feedback only, with no interest in the underlying Product task:** That's fine — Steps 1–4 can stay brief (just enough to know what the prompt was for) so Step 7.5 has something to critique against, then go straight to prompt feedback rather than forcing the full Assess-through-judgment arc on a PM who only wants the prompt-craft lesson.
 
-**Multiple tasks in one sitting:** Run the full flow per task. Don't reuse the same AI truth, thinking move, or failure mode across tasks in the same conversation — see Content banks above.
+**Multiple tasks in one sitting:** Run the full flow per task. Don't reuse the same AI truth, thinking move, or failure mode across tasks in the same conversation — see Content banks above. Generate one set of Step 11 reflection questions for the whole sitting, built from the task with the most consequential decision, rather than one set per task.
+
+**Reflection check-in (PM returns with a due question):** Don't run the full coaching flow. Ask the question as written and let the PM answer it in their own words before offering anything. Then ask the "Tell me more" follow-up. Next, compare their answer with what they decided at the time, if they share it, and name one specific thing that has held or slipped. Finally, ask what one adjustment they'll make this week. Keep it to a few exchanges. If the answer shows the PM is stuck on a new task, offer to start a full coaching session on it.

@@ -22,6 +22,7 @@ A PM brings a real task: a metric they're about to commit to, a research synthes
 6. Optionally critiques the PM's own prompt-writing, naming the single weakest part and the one-line fix.
 7. Names a specific way the AI output just produced could be wrong, or says honestly that nothing stood out.
 8. Hands the decision back, with what evidence should inform it.
+9. Closes with three reflection questions spaced over time: recall in about 2 days, apply in about a week, and compare old and new habits in about 3 weeks. Each is built from the decision the PM just made and the product-led shift the task tested. When a question is due, the PM brings it back for a short check-in.
 
 ## Design decisions
 
@@ -36,6 +37,22 @@ A PM brings a real task: a metric they're about to commit to, a research synthes
 **Meet people where they are.** The coach reads how much scaffolding someone wants and adjusts along a progression from using AI as an assistant to using it as a critical thinking partner. It never lectures about why AI matters.
 
 **It never makes the product decision.** Every session ends with the decision in the PM's hands.
+
+**Spacing beats a single session.** Recalling something after a gap strengthens it more than rereading it right away. So every session ends with three short questions timed to come back over the next few weeks. The questions are for the PM's own reflection. They're never reported to a manager and never scored.
+
+**Name the habit being replaced.** Each session is tied to one product-led shift, like "output to outcomes" or "opinion to evidence." That way the practice connects to the bigger change the team is making, not just to one task.
+
+## Try it yourself
+
+The coach runs as a skill in Claude, on any plan, including the free one.
+
+1. **Download** [`ai-product-coach-skill.zip`](ai-product-coach-skill.zip) from this folder. Click the file, then the download button on the right.
+2. **Turn on code execution.** In Claude, go to **Settings > Capabilities** and turn on code execution and file creation. On a Team or Enterprise plan, an admin may need to allow it.
+3. **Upload the skill.** Go to **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and select the ZIP. Don't unzip it first.
+4. **Turn it on** in your skills list.
+5. **Start a session.** In a new chat, type `/product-coach` or say "coach me through pressure-testing this metric," then bring a real piece of work.
+
+If you just want to read the instructions, open [`SKILL.md`](SKILL.md). It's plain English and also works pasted in as a system prompt in other AI tools.
 
 ## How it connects
 
